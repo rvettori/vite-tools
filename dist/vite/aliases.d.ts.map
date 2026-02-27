@@ -1,0 +1,1 @@
+{"version":3,"file":"aliases.d.ts","sourceRoot":"","sources":["../../src/vite/aliases.ts"],"names":[],"mappings":"AAEA,MAAM,MAAM,oBAAoB,GAAG;IACjC,KAAK,CAAC,EAAE,MAAM,CAAA;IACd,WAAW,CAAC,EAAE,MAAM,CAAA;CACrB,CAAA;AAED,wBAAgB,mBAAmB,CACjC,aAAa,EAAE,MAAM,EACrB,OAAO,GAAE,oBAAyB,GACjC,MAAM,CAAC,MAAM,EAAE,MAAM,CAAC,CAOxB"}

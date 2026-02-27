@@ -1,0 +1,40 @@
+{
+  "name": "@rvettori/vite-tools",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Shared Vite + TypeScript + JSX runtime tools for RVettori projects.",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "configs",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./vite": {
+      "types": "./dist/vite/aliases.d.ts",
+      "import": "./dist/vite/aliases.js"
+    },
+    "./jsx-runtime": {
+      "types": "./dist/runtime/jsx-runtime.d.ts",
+      "import": "./dist/runtime/jsx-runtime.js"
+    },
+    "./jsx-dev-runtime": {
+      "types": "./dist/runtime/jsx-dev-runtime.d.ts",
+      "import": "./dist/runtime/jsx-dev-runtime.js"
+    },
+    "./tsconfig/web": "./configs/tsconfig.web.json"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.2",
+    "typescript": "~5.9.3"
+  }
+}
